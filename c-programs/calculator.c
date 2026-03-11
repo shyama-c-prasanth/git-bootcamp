@@ -45,6 +45,15 @@ int main()
         scanf("%f",& y);
         printf("\n %0.2f,",x/y);
         break;
+        case'e':
+        
+        printf("enter the first number: ");
+        scanf("%f",& x);
+
+     printf("enter the first number: ");
+        scanf("%f",& y);
+        printf("\n %0.2f,",x^y);
+        break;
         default:
         printf("exit");
     }
