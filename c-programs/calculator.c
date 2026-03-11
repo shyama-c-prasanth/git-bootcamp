@@ -54,6 +54,14 @@ int main()
         scanf("%f",& y);
         printf("\n %0.2f,",x^y);
         break;
+        case'f':
+        
+        printf("enter the first number: ");
+        scanf("%f",& x);
+
+    
+        printf("\n %0.2f,",x^(1/2));
+        break;
         default:
         printf("exit");
     }
