@@ -1,0 +1,27 @@
+int main()
+{
+    float x,y;
+    do
+    {
+
+        char op;
+    printf("\n enter the operation: ");
+    scanf("%c",& op);
+    switch(op)
+    {
+        case'a':
+        
+        printf("enter the first number: ");
+        scanf("%f",& x);
+
+     printf("enter the first number: ");
+        scanf("%f",& y);
+        printf("\n %0.2f,",x+y);
+        break;
+        default:
+        printf("exit");
+    }
+    }
+    while(x!=0);
+    return 0;
+}
