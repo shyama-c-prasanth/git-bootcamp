@@ -25,7 +25,16 @@ int main()
 
      printf("enter the first number: ");
         scanf("%f",& y);
-        printf("\n %0.2f,",x-sy);
+        printf("\n %0.2f,",x-y);
+        break;
+        case'c':
+        
+        printf("enter the first number: ");
+        scanf("%f",& x);
+
+     printf("enter the first number: ");
+        scanf("%f",& y);
+        printf("\n %0.2f,",x*y);
         break;
         default:
         printf("exit");
