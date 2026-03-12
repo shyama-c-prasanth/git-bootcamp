@@ -5,4 +5,6 @@ if num%2==0:
 else:
     print("the number is an odd number.")
  square=num_1*num_1
- print("square")
+ print("square",square)
+ cube=num_1*num_1*num_1
+ print("cube",cube)
