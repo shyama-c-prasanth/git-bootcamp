@@ -44,3 +44,5 @@ else:
     print("hello world")
     print("happy daty")
     print("today")
+    print("happy")
+    print("happy")
