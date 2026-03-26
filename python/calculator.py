@@ -42,3 +42,5 @@ else:
     print("errror code")
     print("shyama")
     print("hello world")
+    print("happy daty")
+    print("today")
