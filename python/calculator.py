@@ -40,3 +40,5 @@ if check_pass(mark1, mark2, mark3):
 else:
     print("Student Failed")
     print("errror code")
+    print("shyama")
+    print("hello world")
